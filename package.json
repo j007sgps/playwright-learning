@@ -1,0 +1,30 @@
+{
+  "name": "playwright-learning",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript 學習專案",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:install": "playwright install",
+    "test:codegen": "playwright codegen",
+    "build": "tsc",
+    "start": "echo '請啟動你的測試應用程式'"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "typescript",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^24.2.0",
+    "typescript": "^5.0.0"
+  }
+}
